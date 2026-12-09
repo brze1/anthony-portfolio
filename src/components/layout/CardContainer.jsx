@@ -6,13 +6,13 @@ import chart from '../../assets/Image/tradingview.jpg'
 const CardContainer = () => {
     return(<section className='flex md:flex-row gap-6 justify-center mt-16 mb-8'>
         <div className='flex flex-col gap-4'>
-            <Card img={chart}/>
+            <Card img={chart} link={'#'}/>
         </div>
         
        <div className='flex flex-col gap-4'>
         
-        <Card img={paletteImg}/>
-        <Card img={weatherAppImg}/>
+        <Card img={paletteImg} link={'#'}/>
+        <Card img={weatherAppImg} link={'https://snack.expo.dev/@iianthonyiio/weather-forecast-app'}/>
        </div>
     </section>)
 }

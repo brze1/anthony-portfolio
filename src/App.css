@@ -3,9 +3,8 @@
 @layer base {
   body {
     @apply bg-stone-100;
-    @apply bg-radial via-red-700;
-    background-image: radial-gradient(rgba(0, 0, 0, 0.2) 1px, transparent 1px);
-    background-size: 20px 20px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.2) 1.05px, transparent 1px);
+    background-size: 16px 16px;
     
   }
 }
